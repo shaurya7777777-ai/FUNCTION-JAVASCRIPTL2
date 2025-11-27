@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Function of javascript</title>
+    </head>
+    <body>
+        <button onclick="name(20,20)">click me!</button>
+        <h1 id="result"></h1>
+        <h1 id="result2"></h1>
+        <h1 id="result3"></h1>
+        <script>
+            function multiply()
+            {
+                var x= 10 
+                var y = 45
+                var z = x*y
+                document.getElementById("result3").innerHTML = z
+            }
+            multiply()
+            function addition(a,b) {
+                var result = a+b
+                document.getElementById("result").innerHTML ="The calculation result is:" +result
+            }
+            addition(34,78)
+            function name(num1,num2){
+                document.getElementById("result2").innerHTML= num1 + num2
+            }
+
+        </script>
+    </body>
+</html>
